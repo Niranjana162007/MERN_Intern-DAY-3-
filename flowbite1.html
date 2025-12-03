@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Card</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-gray-100 flex justify-center items-center h-screen">
+
+<div class="relative bg-white max-w-xs w-full p-6 border border-gray-300 rounded-lg shadow-md">
+    
+    <!-- Dropdown Button -->
+    <button id="dropdownButton" class="absolute top-2 right-2 text-gray-600 hover:text-gray-900 bg-gray-100 border border-gray-300 hover:bg-gray-200 rounded-md p-1.5">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" xmlns="http://www.w3.org/2000/svg">
+            <path d="M6 12h.01M12 12h.01M18 12h.01"/>
+        </svg>
+    </button>
+
+    <!-- Dropdown Menu -->
+    <div id="dropdown" class="hidden absolute right-2 top-12 z-10 bg-white border border-gray-300 rounded-md shadow-lg w-36">
+        <ul class="p-2 text-sm text-gray-700 font-medium">
+            <li>
+                <a href="#" class="block p-2 hover:bg-gray-200 rounded-md">Edit</a>
+            </li>
+            <li>
+                <a href="#" class="block p-2 hover:bg-gray-200 rounded-md">Export Data</a>
+            </li>
+            <li>
+                <a href="#" class="block p-2 text-red-600 hover:bg-gray-200 rounded-md">Delete</a>
+            </li>
+        </ul>
+    </div>
+
+    <!-- Profile -->
+    <div class="flex flex-col items-center">
+        <img class="w-24 h-24 mb-6 rounded-full" src="https://media.fortuneindia.com/fortune-india/import/2022-12/0599e252-e61e-4aa3-be86-54e4761e48f2/Sundar_Pichai_02064_copy.jpg?rect=0,0,2910,1637&w=640&auto=format,compress&q=80" alt="Profile Photo">
+        
+        <h5 class="text-xl font-semibold text-gray-900">Sundhar Pitchai</h5>
+        <span class="text-sm text-gray-600">Google-CEO</span>
+
+        <div class="flex mt-4 gap-4">
+            
+            <!-- Follow Button -->
+            <button class="flex items-center bg-blue-600 text-white px-4 py-2.5 rounded-md hover:bg-blue-700 shadow">
+                <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" stroke-width="2" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M16 12h4m-2 2v-4M4 18v-1a3 3 0 013-3h4a3 3 0 013 3v1a1 1 0 01-1 1H5a1 1 0 01-1-1zm8-10a3 3 0 11-6 0 3 3 0 016 0z"/>
+                </svg>
+                Follow me
+            </button>
+
+            <!-- Message Button -->
+            <button class="bg-gray-200 text-gray-800 px-4 py-2.5 rounded-md border border-gray-300 hover:bg-gray-300 shadow">
+                Message
+            </button>
+
+        </div>
+    </div>
+
+</div>
+
+<!-- Dropdown Toggle Script -->
+<script>
+    document.getElementById("dropdownButton").onclick = function () {
+        document.getElementById("dropdown").classList.toggle("hidden");
+    }
+</script>
+
+</body>
+</html>

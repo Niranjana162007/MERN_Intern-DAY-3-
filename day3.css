@@ -1,0 +1,30 @@
+button{
+    color: white;
+    background-color: red;
+    height: 35px;
+    width: 105px;
+    cursor: pointer;
+    margin-right: 20px;
+    border-radius: 10px;
+    border: none;
+}
+.button:hover{
+    opacity: 0.6;
+}
+.box{
+    margin-left: 50px;
+    margin-top: 50px;
+    height: 50px;
+    width: 100px;
+    border: solid black;
+    border-width: 1px;
+}
+h4{
+    position: relative;
+    top: 10px;
+    left: 20px;
+}
+h1{
+    position: sticky;
+    top:200px;
+}

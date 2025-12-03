@@ -1,0 +1,67 @@
+.box1{
+    height:30px;
+    width:20px;
+    position: relative;
+    left:10px;
+    top:10px;
+    z-index:1;
+    border: 2px solid orchid;
+    background-color: orchid;
+    margin:20px;
+}
+.box2{
+    position: relative;
+    height:30px;
+    width:20px;
+    left:10px;
+    top:10px;
+    z-index:0;
+    margin:20px;
+    border: 2px solid crimson;
+    background-color:crimson;
+}
+.box3{
+    position: relative;
+    height:30px;
+    width:20px;
+    left:10px;
+    top:10px;
+    z-index:5;
+    margin:20px;
+    border: 2px solid hotpink;
+    background-color: hotpink;
+}
+.overflow1{
+    background-color: coral;
+    width: 200px;
+    height: 65px;
+    border: 1px solid;
+    overflow: visible;
+}
+.overflow2{
+    background-color:lawngreen;
+    width: 200px;
+    height: 65px;
+    border: 1px solid;
+    overflow: hidden;
+    margin:100px;
+    margin-left: 10px;
+}
+.overflow3{
+    background-color:plum;
+    width: 200px;
+    height: 65px;
+    border: 1px solid;
+    overflow: scroll;
+    margin:100px;
+    margin-left: 10px;
+}
+.overflow4{
+    background-color:rgb(252, 0, 227);
+    width: 200px;
+    height: 65px;
+    border: 1px solid;
+    overflow: auto;
+    margin:100px;
+    margin-left: 10px;
+}
